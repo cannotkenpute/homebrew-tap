@@ -1,8 +1,8 @@
 class DatomMapsNode < Formula
   desc "Outbound-only node for the datom.maps network"
   homepage "https://map.datom.world"
-  url "https://map.datom.world/brew/datom-maps-node-0.7.2.tar.gz"
-  sha256 "43fc9376ff780098fbc33958ca7f6a7f5c799f4ee82aa8b57ceac9bad16ff40b"
+  url "https://map.datom.world/brew/datom-maps-node-0.7.3.tar.gz"
+  sha256 "2a195426acabc766541146c3f429b8f3d4c821a4b8b4f37b757146da1a525f74"
   license "Unlicense"
 
   depends_on "node"
