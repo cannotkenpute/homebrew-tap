@@ -1,15 +1,15 @@
 class DatomMapsNode < Formula
   desc "Outbound-only node for the datom.maps network"
   homepage "https://map.datom.world"
-  url "https://map.datom.world/brew/datom-maps-node-0.7.3.tar.gz"
-  sha256 "2a195426acabc766541146c3f429b8f3d4c821a4b8b4f37b757146da1a525f74"
+  url "https://map.datom.world/brew/datom-maps-node-0.7.4.tar.gz"
+  sha256 "954498c86989f3a73a71fb016d351044ef595939ee32298c436a903f0661efdd"
   license "Unlicense"
 
   depends_on "node"
 
   def install
     libexec.install "datom-maps-node.mjs", "dht.mjs", "onboarding.mjs",
-                    "replica.mjs", "datom-sync.mjs", "README.md", "LICENSE",
+                    "replica.mjs", "datom-sync.mjs", "README.md", "CHANGELOG.md", "LICENSE",
                     "vendor"
     # the node resolves its sibling .mjs files + vendor/ relative to the real
     # path of the script, so the wrapper just execs it
